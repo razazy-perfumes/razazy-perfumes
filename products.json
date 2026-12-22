@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "nameAr": "رذاذي - فخامة",
-    "nameEn": "Razazy - Luxury",
+    "nameAr": "رذاذي - ملكي",
+    "nameEn": "Razazy - ROYAL",
     "cats": ["oriental", "unisex"],
     "rating": 4.9,
     "reviewsCount": 42,
@@ -13,7 +13,7 @@
     "characterEn": "Luxury Woody Aromatic",
     "usage": "المناسبات الرسمية، المساء، الأجواء المعتدلة",
     "usageEn": "Formal occasions, evenings, mild weather",
-    "price": 35,
+    "price": 50,
     "img": "bottle.jpg",
     "reviews": [
       {
@@ -41,7 +41,7 @@
   },
   {
     "id": 2,
-    "nameAr": "رذاذي - تميز",
+    "nameAr": "رذاذي - بصمه",
     "nameEn": "Razazy - Signature",
     "cats": ["men"],
     "rating": 4.8,
@@ -53,7 +53,7 @@
     "characterEn": "Warm Citrus Aromatic",
     "usage": "اليومي، العمل، اللقاءات الخاصة",
     "usageEn": "Daily wear, work, special meetups",
-    "price": 35,
+    "price": 50,
     "img": "bottle.jpg",
     "reviews": [
       {
