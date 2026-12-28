@@ -114,8 +114,8 @@
   },
   {
     "id": 4,
-    "nameAr": "رذاذي - نيتش",
-    "nameEn": "Razazy - Niche Velvet",
+    "nameAr": "رذاذي - رغد",
+    "nameEn": "Razazy - RAGHAD",
     "cats": ["women", "oriental"],
     "rating": 5.0,
     "reviewsCount": 28,
@@ -126,7 +126,7 @@
     "characterEn": "Velvety Floral Oriental",
     "usage": "الأمسيات الخاصة، السهرات، البرد",
     "usageEn": "Special evenings, nights out, cool weather",
-    "price": 35,
+    "price": 45,
     "img": "bottle.jpg",
     "reviews": [
       {
@@ -180,7 +180,7 @@
   },
   {
     "id": 6,
-    "nameAr": "رذاذي - الجاذبية",
+    "nameAr": "رذاذي -   وقار ",
     "nameEn": "Razazy - Magnetic Attraction",
     "cats": ["men", "oriental"],
     "rating": 4.8,
