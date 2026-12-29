@@ -40,6 +40,38 @@
     ]
   },
   {
+
+  {
+    "id": 101,
+    "size": 30,
+    "isNew": true,
+    "badge": "جديد",
+    "badgeEn": "NEW",
+    "nameAr": "رذاذي - ملكي (30 مل)",
+    "nameEn": "Razazy - ROYAL (30ml)",
+    "cats": ["oriental", "unisex"],
+    "rating": 4.9,
+    "reviewsCount": 42,
+    "stock": 18,
+    "desc": "توليفة صُممت لتعبر عن الرقي الكلاسيكي والحضور المهيب، تجمع الانتعاش الأنيق بالعمق الدافئ لمرافقتك في المناسبات الرسمية.",
+    "descEn": "Crafted to express classic refinement and commanding presence, blending crisp freshness with warm depth for formal occasions.",
+    "character": "أروماتك - خشبي فاخر",
+    "characterEn": "Luxury Woody Aromatic",
+    "usage": "المناسبات الرسمية، المساء، الأجواء المعتدلة",
+    "usageEn": "Formal occasions, evenings, mild weather",
+    "price": 35,
+    "img": "bottle.jpg",
+    "reviews": [
+      {
+        "stars": 5,
+        "text": "عطر فخم جداً وثباته ممتاز، استخدمته في مناسبة رسمية وحصلت على الكثير من الإطراءات.",
+        "textEn": "Very luxurious perfume with great longevity; wore it at a formal event and got many compliments.",
+        "who": "عبدالله م. | الرياض",
+        "whoEn": "Abdullah M. | Riyadh"
+      }
+    ]
+  }
+
     "id": 2,
     "nameAr": "رذاذي - أفق",
     "nameEn": "Razazy - Afaq",
