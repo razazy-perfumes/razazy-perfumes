@@ -147,8 +147,8 @@
   },
   {
     "id": 5,
-    "nameAr": "رذاذي - بصمة خاصة",
-    "nameEn": "Razazy - Special Scent",
+    "nameAr": "رذاذي - أفق",
+    "nameEn": "Razazy - AFAQ",
     "cats": ["unisex"],
     "rating": 4.9,
     "reviewsCount": 33,
@@ -159,7 +159,7 @@
     "characterEn": "Balanced Woody Floral",
     "usage": "متعدد الاستخدامات، كل الفصول",
     "usageEn": "Versatile, all seasons",
-    "price": 35,
+    "price": 50,
     "img": "bottle.jpg",
     "reviews": [
       {
