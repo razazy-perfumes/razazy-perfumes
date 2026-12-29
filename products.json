@@ -216,6 +216,43 @@
     ]
   },
   {
+"id": 104,
+    "size": 30,
+    "isNew": true,
+    "badge": "جديد",
+    "badgeEn": "NEW",
+    "nameAr": "رذاذي - رغد (30 مل)",
+    "nameEn": "Razazy - RAGHAD (30ml)",
+    "cats": ["women", "oriental"],
+    "rating": 5.0,
+    "reviewsCount": 28,
+    "stock": 9,
+    "desc": "تجربة مخملية من عالم النيش، تدرج يبدأ بنفحات غامضة ويستقر على لمسة ناعمة دافئة تلامس الحواس.",
+    "descEn": "A velvety niche experience unfolding from mysterious notes into a soft, warm embrace on the senses.",
+    "character": "زهري - شرقي مخملي",
+    "characterEn": "Velvety Floral Oriental",
+    "usage": "الأمسيات الخاصة، السهرات، البرد",
+    "usageEn": "Special evenings, nights out, cool weather",
+    "price": 32,
+    "img": "perfume-raghad.jpg",
+    "reviews": [
+      {
+        "stars": 5,
+        "text": "نفس إحساس النيش بس بحجم ألطف وسعر يريحك.",
+        "textEn": "Same niche vibe in a handier size at a very easy price.",
+        "who": "نورة ع. | الرياض",
+        "whoEn": "Noura A. | Riyadh"
+      },
+      {
+        "stars": 5,
+        "text": "أخذته معي في عزومة والكل سألني عنه من أول ساعة.",
+        "textEn": "Took it to a gathering and people asked about it within the first hour.",
+        "who": "لمى ف. | جدة",
+        "whoEn": "Lama F. | Jeddah"
+      }
+    ]
+  },
+{
     "id": 5,
     "nameAr": "رذاذي - بصمه",
     "nameEn": "Razazy - Signature",
