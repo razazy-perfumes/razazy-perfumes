@@ -41,8 +41,8 @@
   },
   {
     "id": 2,
-    "nameAr": "رذاذي - بصمه",
-    "nameEn": "Razazy - Signature",
+    "nameAr": "رذاذي - افق",
+    "nameEn": "Razazy - Afaq",
     "cats": ["men"],
     "rating": 4.8,
     "reviewsCount": 35,
@@ -147,8 +147,8 @@
   },
   {
     "id": 5,
-    "nameAr": "رذاذي - أفق",
-    "nameEn": "Razazy - Afaq",
+    "nameAr": "رذاذي - بصمه",
+    "nameEn": "Razazy - Signature",
     "cats": ["unisex"],
     "rating": 4.9,
     "reviewsCount": 33,
