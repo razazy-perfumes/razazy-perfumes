@@ -192,7 +192,7 @@
     "characterEn": "Warm Spicy Oriental",
     "usage": "السهرات والمناسبات المسائية والشتاء",
     "usageEn": "Evening gatherings, nights, winter",
-    "price": 35,
+    "price": 50,
     "img": "bottle.jpg",
     "reviews": [
       {
@@ -300,8 +300,8 @@
   },
   {
     "id": 9,
-    "nameAr": "رذاذي - الفخامة الهادئة",
-    "nameEn": "Razazy - Calm Luxury",
+    "nameAr": "رذاذي - حرير",
+    "nameEn": "Razazy - silk",
     "cats": ["women", "unisex"],
     "rating": 4.9,
     "reviewsCount": 24,
@@ -312,7 +312,7 @@
     "characterEn": "Soft Powdery Musk",
     "usage": "الاسترخاء، العمل المكتبي، اللقاءات العائلية",
     "usageEn": "Relaxation, office wear, family gatherings",
-    "price": 35,
+    "price": 45,
     "img": "bottle.jpg",
     "reviews": [
       {
@@ -333,8 +333,8 @@
   },
   {
     "id": 10,
-    "nameAr": "رذاذي - رومانسية",
-    "nameEn": "Razazy - Romantic",
+    "nameAr": "رذاذي - نغم",
+    "nameEn": "Razazy - Nagham",
     "cats": ["women"],
     "rating": 5.0,
     "reviewsCount": 31,
@@ -345,7 +345,7 @@
     "characterEn": "Dreamy Floral Musk",
     "usage": "الأمسيات الرومانسية والهدايا",
     "usageEn": "Romantic evenings and gifts",
-    "price": 35,
+    "price": 45,
     "img": "bottle.jpg",
     "reviews": [
       {
@@ -373,8 +373,8 @@
   },
   {
     "id": 11,
-    "nameAr": "رذاذي - نغم الفخامة القوية",
-    "nameEn": "Razazy - Naghram Luxury",
+    "nameAr": "رذاذي - مهاب",
+    "nameEn": "Razazy -  Mahaba",
     "cats": ["oriental", "men"],
     "rating": 4.8,
     "reviewsCount": 44,
@@ -385,7 +385,7 @@
     "characterEn": "Concentrated Woody Musk",
     "usage": "الأجواء الباردة والمناسبات الفاخرة",
     "usageEn": "Cold weather and luxury occasions",
-    "price": 35,
+    "price": 50,
     "img": "bottle.jpg",
     "reviews": [
       {
