@@ -104,6 +104,43 @@
       }
     ]
   },
+{
+ "id": 102,
+    "size": 30,
+    "isNew": true,
+    "badge": "جديد",
+    "badgeEn": "NEW",
+    "nameAr": "رذاذي - أفق (30 مل)",
+    "nameEn": "Razazy - Afaq (30ml)",
+    "cats": ["men"],
+    "rating": 4.8,
+    "reviewsCount": 35,
+    "stock": 14,
+    "desc": "عطر لمن يرفضون أن يكونوا عاديين، تركيبة تجمع الحيوية العصرية والجاذبية الدافئة لتأسر الحواس ويصعب نسيانها.",
+    "descEn": "For those who refuse to blend in, a composition uniting modern vitality and warm allure to captivate the senses.",
+    "character": "حمضي - أروماتك دافئ",
+    "characterEn": "Warm Citrus Aromatic",
+    "usage": "اليومي، العمل، اللقاءات الخاصة",
+    "usageEn": "Daily wear, work, special meetups",
+    "price": 35,
+    "img": "bottle.jpg",
+    "reviews": [
+      {
+        "stars": 5,
+        "text": "حجم عملي جداً للشنطة، وثبت معي في الدوام أكثر مما توقعت.",
+        "textEn": "Very practical bag size, held up through my shift better than expected.",
+        "who": "فهد أ. | الرياض",
+        "whoEn": "Fahad A. | Riyadh"
+      },
+      {
+        "stars": 5,
+        "text": "بصراحة له طابع مختلف عن المألوف، الـ 30 مل خيار ممتاز للتجربة اليومية.",
+        "textEn": "Honestly has its own character; the 30ml is a great pick for daily wear.",
+        "who": "سعد م. | مكة",
+        "whoEn": "Saad M. | Makkah"
+      }
+    ]
+  },
   {
     "id": 3,
     "nameAr": "رذاذي - انتعاش",
@@ -141,43 +178,6 @@
         "textEn": "Light and refreshing, though longevity is moderate in extreme heat.",
         "who": "يوسف ك. | الخبر",
         "whoEn": "Yousef K. | Khobar"
-      }
-    ]
-  },
-  {
- "id": 102,
-    "size": 30,
-    "isNew": true,
-    "badge": "جديد",
-    "badgeEn": "NEW",
-    "nameAr": "رذاذي - أفق (30 مل)",
-    "nameEn": "Razazy - Afaq (30ml)",
-    "cats": ["men"],
-    "rating": 4.8,
-    "reviewsCount": 35,
-    "stock": 14,
-    "desc": "عطر لمن يرفضون أن يكونوا عاديين، تركيبة تجمع الحيوية العصرية والجاذبية الدافئة لتأسر الحواس ويصعب نسيانها.",
-    "descEn": "For those who refuse to blend in, a composition uniting modern vitality and warm allure to captivate the senses.",
-    "character": "حمضي - أروماتك دافئ",
-    "characterEn": "Warm Citrus Aromatic",
-    "usage": "اليومي، العمل، اللقاءات الخاصة",
-    "usageEn": "Daily wear, work, special meetups",
-    "price": 35,
-    "img": "bottle.jpg",
-    "reviews": [
-      {
-        "stars": 5,
-        "text": "حجم عملي جداً للشنطة، وثبت معي في الدوام أكثر مما توقعت.",
-        "textEn": "Very practical bag size, held up through my shift better than expected.",
-        "who": "فهد أ. | الرياض",
-        "whoEn": "Fahad A. | Riyadh"
-      },
-      {
-        "stars": 5,
-        "text": "بصراحة له طابع مختلف عن المألوف، الـ 30 مل خيار ممتاز للتجربة اليومية.",
-        "textEn": "Honestly has its own character; the 30ml is a great pick for daily wear.",
-        "who": "سعد م. | مكة",
-        "whoEn": "Saad M. | Makkah"
       }
     ]
   },
