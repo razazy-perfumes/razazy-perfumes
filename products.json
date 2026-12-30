@@ -51,15 +51,15 @@
     "cats": ["oriental", "unisex"],
     "rating": 4.9,
     "reviewsCount": 42,
-    "stock": 18,
+    "stock": 20,
     "desc": "توليفة صُممت لتعبر عن الرقي الكلاسيكي والحضور المهيب، تجمع الانتعاش الأنيق بالعمق الدافئ لمرافقتك في المناسبات الرسمية.",
     "descEn": "Crafted to express classic refinement and commanding presence, blending crisp freshness with warm depth for formal occasions.",
     "character": "أروماتك - خشبي فاخر",
     "characterEn": "Luxury Woody Aromatic",
     "usage": "المناسبات الرسمية، المساء، الأجواء المعتدلة",
     "usageEn": "Formal occasions, evenings, mild weather",
-    "price": 35,
-    "img": "bottle.jpg",
+    "price": 25,
+    "img": "perfume-royal-30ml.jpg",
     "reviews": [
       {
         "stars": 5,
