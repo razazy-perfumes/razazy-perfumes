@@ -733,7 +733,7 @@ html[dir="ltr"] .pwa-install-text{text-align:left}
       <div class="modal-specs">
         <div class="spec-item"><span class="spec-label">الطابع:</span><span id="mChar" class="spec-val"></span></div>
         <div class="spec-item"><span class="spec-label">أوقات الاستخدام:</span><span id="mUsage" class="spec-val"></span></div>
-        <div class="spec-item"><span class="spec-label">الحجم:</span><span class="spec-val">50 مل / 1.7 FL.OZ — Eau de Parfum</span></div>
+        <div class="spec-item"><span class="spec-label">الحجم:</span><span id="mSizeSpec" class="spec-val">50 مل / 1.7 FL.OZ — Eau de Parfum</span></div>
         <div class="spec-item"><span class="spec-label">حالة المخزون:</span><span id="mStock" class="spec-val"></span></div>
         <div class="spec-item" style="margin-bottom:0"><span class="spec-label">السعر:</span><span id="mPrice" class="modal-price"></span></div>
       </div>
@@ -742,14 +742,15 @@ html[dir="ltr"] .pwa-install-text{text-align:left}
         <span class="option-label">اختر الباقة:</span>
         <div class="pack-grid" id="packGrid">
           <button type="button" class="pack-btn active" data-pack="single">
-            <span class="p-title">عبوة واحدة (50 مل)</span>
+            <span class="p-title" id="packSingleTitle">عبوة واحدة (50 مل)</span>
             <span class="p-sub" id="packSinglePrice">35 ريال</span>
           </button>
           <button type="button" class="pack-btn" data-pack="duo">
-            <span class="p-title">باقة عبوتين (100 مل)</span>
+            <span class="p-title" id="packDuoTitle">باقة عبوتين (100 مل)</span>
             <span class="p-sub" id="packDuoPrice">65 ريال (وفر 5 ريال)</span>
           </button>
         </div>
+
         <div class="modal-qty-row">
           <span class="option-label" style="margin:0">الكمية:</span>
           <div class="qty-controls">
@@ -921,6 +922,26 @@ const PACKS = {
   single: {label: "عبوة واحدة (50 مل)", labelEn: "Single Bottle (50 ml)", mult: 1, discount: 0},
   duo:    {label: "باقة عبوتين (100 مل)", labelEn: "Duo Pack (100 ml)", mult: 2, discount: 5}
 };
+
+function getSizePackTexts(size){
+  const sz = Number(size) === 30 ? 30 : 50;
+  if(sz === 30){
+    return {
+      spec: "30 مل / 1.0 FL.OZ — Eau de Parfum",
+      singleAr: "عبوة واحدة (30 مل)",
+      singleEn: "Single Bottle (30 ml)",
+      duoAr: "باقة عبوتين (60 مل)",
+      duoEn: "Duo Pack (60 ml)"
+    };
+  }
+  return {
+    spec: "50 مل / 1.7 FL.OZ — Eau de Parfum",
+    singleAr: "عبوة واحدة (50 مل)",
+    singleEn: "Single Bottle (50 ml)",
+    duoAr: "باقة عبوتين (100 مل)",
+    duoEn: "Duo Pack (100 ml)"
+  };
+}
 
 const perfumes = [
  {id:1,nameAr:'رذاذي - فخامة',nameEn:'Razazy - Luxury',cats:['oriental','unisex'],rating:4.9,reviewsCount:42,stock:18,desc:'توليفة صُممت لتعبر عن الرقي الكلاسيكي والحضور المهيب، تجمع الانتعاش الأنيق بالعمق الدافئ لمرافقتك في المناسبات الرسمية.',descEn:'Crafted to express classic refinement and commanding presence, blending crisp freshness with warm depth for formal occasions.',character:'أروماتك - خشبي فاخر',characterEn:'Luxury Woody Aromatic',usage:'المناسبات الرسمية، المساء، الأجواء المعتدلة',usageEn:'Formal occasions, evenings, mild weather',price:35,img:'bottle.jpg',reviews:[{stars:5,text:'عطر فخم جداً وثباته ممتاز، استخدمته في مناسبة رسمية وحصلت على الكثير من الإطراءات.',textEn:'Very luxurious perfume with great longevity; wore it at a formal event and got many compliments.',who:'عبدالله م. | الرياض',whoEn:'Abdullah M. | Riyadh'},{stars:5,text:'رائحة راقية تليق بالرجال، أنصح به بشدة.',textEn:'Refined scent suited for men, highly recommended.',who:'خالد س. | جدة',whoEn:'Khaled S. | Jeddah'},{stars:4,text:'جميل لكن أتمنى يكون الفوحان أقوى قليلاً.',textEn:'Nice scent, though I wish the projection were slightly stronger.',who:'محمد ع. | الدمام',whoEn:'Mohammed A. | Dammam'}]},
@@ -2119,6 +2140,10 @@ function triggerCartWhatsappCheckout(e){
 function syncModalPackAndWa(){
   if(!currentP) return;
   const safeStock = Math.max(1, Number(currentP.stock) || 1);
+const sizeTxt = getSizePackTexts(currentP.size);
+  if($('mSizeSpec')) $('mSizeSpec').textContent = sizeTxt.spec;
+  if($('packSingleTitle')) $('packSingleTitle').textContent = isEnLang() ? sizeTxt.singleEn : sizeTxt.singleAr;
+  if($('packDuoTitle')) $('packDuoTitle').textContent = isEnLang() ? sizeTxt.duoEn : sizeTxt.duoAr;
   const singlePrice = getPackUnitPrice(currentP.price, 'single');
   const duoPrice = getPackUnitPrice(currentP.price, 'duo');
   const saving = Math.max(0, currentP.price * 2 - duoPrice);
