@@ -285,6 +285,43 @@
       }
     ]
   },
+{
+    "id": 105,
+    "size": 30,
+    "isNew": true,
+    "badge": "جديد",
+    "badgeEn": "NEW",
+    "nameAr": "رذاذي - بصمه (30 مل)",
+    "nameEn": "Razazy - Signature (30ml)",
+    "cats": ["unisex"],
+    "rating": 4.9,
+    "reviewsCount": 33,
+    "stock": 12,
+    "desc": "بصمة تسبقك لأي مكان، مزيج بارع بين الانتعاش الراقي واللمسات الحسية الدافئة يترك أثراً عالقاً.",
+    "descEn": "A signature that precedes you anywhere, artfully balancing refined freshness with warm sensual notes.",
+    "character": "خشبي - زهري متوازن",
+    "characterEn": "Balanced Woody Floral",
+    "usage": "متعدد الاستخدامات، كل الفصول",
+    "usageEn": "Versatile, all seasons",
+    "price": 25,
+    "img": "perfume-basma-30ml.jpg",
+    "reviews": [
+      {
+        "stars": 5,
+        "text": "ما يخيّب بأي وقت، لا هو مزعج ولا هو باهت.",
+        "textEn": "Reliable anytime—neither loud nor dull.",
+        "who": "سارة ب. | الدمام",
+        "whoEn": "Sara B. | Dammam"
+      },
+      {
+        "stars": 5,
+        "text": "جربته هدية صغيرة أولاً، وبعدها رجعت أطلبه مرة ثانية.",
+        "textEn": "Picked it up as a small gift first, then came back for another.",
+        "who": "هند م. | الرياض",
+        "whoEn": "Hind M. | Riyadh"
+      }
+    ]
+  },
   {
     "id": 6,
     "nameAr": "رذاذي -   وقار ",
