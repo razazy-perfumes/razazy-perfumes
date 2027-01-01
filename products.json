@@ -596,6 +596,50 @@
       }
     ]
   },
+ {
+    "id": 110,
+    "size": 30,
+    "isNew": true,
+    "badge": "جديد",
+    "badgeEn": "NEW",
+    "nameAr": "رذاذي - نغم (30 مل)",
+    "nameEn": "Razazy - Nagham (30ml)",
+    "cats": ["women"],
+    "rating": 5.0,
+    "reviewsCount": 31,
+    "stock": 8,
+    "desc": "ترجمة عطرية للمشاعر الدافئة، تناغم ساحر بين النفحات الزهرية والمسك الناعم يفيض بالأنوثة.",
+    "descEn": "A fragrant translation of warm emotions, harmonizing floral notes with soft musk for effortless femininity.",
+    "character": "زهري - مسكي حالم",
+    "characterEn": "Dreamy Floral Musk",
+    "usage": "الأمسيات الرومانسية والهدايا",
+    "usageEn": "Romantic evenings and gifts",
+    "price": 25,
+    "img": "perfume-nagham-30ml.jpg",
+    "reviews": [
+      {
+        "stars": 5,
+        "text": "أنثوي وهادي، يطلع أجمل بعد ما يبرد شوي.",
+        "textEn": "Feminine and gentle; settles even nicer after the first few minutes.",
+        "who": "جنى ف. | جدة",
+        "whoEn": "Jana F. | Jeddah"
+      },
+      {
+        "stars": 5,
+        "text": "خيار موفق كهدية، شكله وحجمه مرتبين.",
+        "textEn": "A solid gift choice; the size and presentation feel neat.",
+        "who": "أحمد ع. | الرياض",
+        "whoEn": "Ahmed A. | Riyadh"
+      },
+      {
+        "stars": 5,
+        "text": "ورد ومسك بدون ثقل، مناسب لطلعات العصر والمساء.",
+        "textEn": "Floral and musky without feeling heavy; great for late afternoon or evening.",
+        "who": "لينا ح. | الدمام",
+        "whoEn": "Lina H. | Dammam"
+      }
+    ]
+  },
   {
     "id": 11,
     "nameAr": "رذاذي - مهاب",
@@ -631,6 +675,50 @@
         "stars": 4,
         "text": "ثقيل وجميل، لكن يحتاج جو بارد.",
         "textEn": "Rich and pleasant, though best in cool weather.",
+        "who": "ناصر س. | تبوك",
+        "whoEn": "Nasser S. | Tabuk"
+      }
+    ]
+  },
+{
+    "id": 111,
+    "size": 30,
+    "isNew": true,
+    "badge": "جديد",
+    "badgeEn": "NEW",
+    "nameAr": "رذاذي - مهاب (30 مل)",
+    "nameEn": "Razazy -  Mahaba (30ml)",
+    "cats": ["oriental", "men"],
+    "rating": 4.8,
+    "reviewsCount": 44,
+    "stock": 6,
+    "desc": "سيمفونية جريئة لعشاق العطور الثقيلة، عمق الأخشاب مع قوة المسك المركز يفرض حضوره لأيام.",
+    "descEn": "A bold symphony for heavy-scent lovers: deep woods and concentrated musk commanding presence for days.",
+    "character": "خشبي - مسكي مركز",
+    "characterEn": "Concentrated Woody Musk",
+    "usage": "الأجواء الباردة والمناسبات الفاخرة",
+    "usageEn": "Cold weather and luxury occasions",
+    "price": 25,
+    "img": "perfume-mahaba-30ml.jpg",
+    "reviews": [
+      {
+        "stars": 5,
+        "text": "ثقيل ومليان شخصية، رشة أو ثنتين تكفي.",
+        "textEn": "Rich and full of character; a spray or two goes a long way.",
+        "who": "مشعل ر. | الرياض",
+        "whoEn": "Meshal R. | Riyadh"
+      },
+      {
+        "stars": 5,
+        "text": "مقارنة بالسعر والحجم يعطيك أداء ممتاز في الشتاء.",
+        "textEn": "For the size and price, it performs strongly in winter.",
+        "who": "عادل م. | جدة",
+        "whoEn": "Adel M. | Jeddah"
+      },
+      {
+        "stars": 4,
+        "text": "حلو جداً بس يفضّل تجربة قبل الشراء للي ما يحب الثقيل.",
+        "textEn": "Very nice, though worth sampling first if you dislike heavy scents.",
         "who": "ناصر س. | تبوك",
         "whoEn": "Nasser S. | Tabuk"
       }
