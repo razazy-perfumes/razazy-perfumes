@@ -362,6 +362,50 @@
       }
     ]
   },
+{
+    "id": 106,
+    "size": 30,
+    "isNew": true,
+    "badge": "جديد",
+    "badgeEn": "NEW",
+    "nameAr": "رذاذي -   سلطان  (30 مل)",
+    "nameEn": "Razazy -  Waqar (30ml)",
+    "cats": ["men", "oriental"],
+    "rating": 4.8,
+    "reviewsCount": 47,
+    "stock": 3,
+    "desc": "قوة جذب لا تُقاوم، عطر جريء ومكثف يرتكز على نفحات عميقة تمنحك فوحاناً قوياً وثباتاً طويل الأمد.",
+    "descEn": "An irresistible pull; a bold, intense fragrance anchored by deep notes for strong projection and long wear.",
+    "character": "شرقي - تابلي دافئ",
+    "characterEn": "Warm Spicy Oriental",
+    "usage": "السهرات والمناسبات المسائية والشتاء",
+    "usageEn": "Evening gatherings, nights, winter",
+    "price": 25,
+    "img": "perfume-sultan-30ml.jpg",
+    "reviews": [
+      {
+        "stars": 5,
+        "text": "رغم صغر الحجم تركيزه واضح ويبقى أثره على الثوب.",
+        "textEn": "Despite the compact size, the concentration is clear and lingers on fabric.",
+        "who": "ماجد ع. | الرياض",
+        "whoEn": "Majed A. | Riyadh"
+      },
+      {
+        "stars": 5,
+        "text": "رفيق ممتاز لطلعات الليل في البرد.",
+        "textEn": "Great companion for chilly night outings.",
+        "who": "تركي س. | جدة",
+        "whoEn": "Turki S. | Jeddah"
+      },
+      {
+        "stars": 4,
+        "text": "حضوره قوي، أنسب له أجواء المساء أكثر من النهار.",
+        "textEn": "Strong presence; fits evenings better than daytime.",
+        "who": "بدر ح. | المدينة",
+        "whoEn": "Bader H. | Madinah"
+      }
+    ]
+  },
   {
     "id": 7,
     "nameAr": "رذاذي - ملكي",
