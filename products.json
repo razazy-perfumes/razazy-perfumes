@@ -324,7 +324,7 @@
   },
   {
     "id": 6,
-    "nameAr": "رذاذي -   وقار ",
+    "nameAr": "رذاذي -   سلطان ",
     "nameEn": "Razazy -  Waqar",
     "cats": ["men", "oriental"],
     "rating": 4.8,
@@ -556,6 +556,43 @@
         "textEn": "Soft floral without being overpowering, reflects elegance.",
         "who": "لينا ح. | الدمام",
         "whoEn": "Lina H. | Dammam"
+      }
+    ]
+  },
+{
+    "id": 109,
+    "size": 30,
+    "isNew": true,
+    "badge": "جديد",
+    "badgeEn": "NEW",
+    "nameAr": "رذاذي - حرير (30 مل)",
+    "nameEn": "Razazy - silk (30ml)",
+    "cats": ["women", "unisex"],
+    "rating": 4.9,
+    "reviewsCount": 24,
+    "stock": 11,
+    "desc": "الأناقة الحقيقية لا تحتاج صخباً، مسك فاخر ولمسات هادئة تمنحك حضوراً راقياً دون حدة.",
+    "descEn": "True elegance needs no noise; fine musk and serene notes for a graceful presence without harshness.",
+    "character": "مسكي - بودري ناعم",
+    "characterEn": "Soft Powdery Musk",
+    "usage": "الاسترخاء، العمل المكتبي، اللقاءات العائلية",
+    "usageEn": "Relaxation, office wear, family gatherings",
+    "price": 25,
+    "img": "perfume-hareer-30ml.jpg",
+    "reviews": [
+      {
+        "stars": 5,
+        "text": "مريح جداً للدوام وما يصدّع، حجمه لطيف على التسريحة أو الشنطة.",
+        "textEn": "Easy on the head at work, and a neat size for a bag or vanity.",
+        "who": "ريم س. | الرياض",
+        "whoEn": "Reem S. | Riyadh"
+      },
+      {
+        "stars": 5,
+        "text": "لمسته ناعمة وهادية، تحس كأنه عطر عناية يومية.",
+        "textEn": "Soft and calm—feels like an everyday comfort scent.",
+        "who": "دانة م. | الخبر",
+        "whoEn": "Dana M. | Khobar"
       }
     ]
   },
